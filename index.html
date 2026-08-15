@@ -81,15 +81,16 @@
                         I am a <span id="typewriter" class="typewriter-text"></span><span class="cursor">|</span>
                     </h2>
                     <p class="hero-description">
-                        Full-stack engineer and AI developer. Specializing in constructing scalable MERN stack web applications and integrating intelligent LLM agent systems.
+                        Aspiring AI Engineer specializing in LLM pipelines, Retrieval-Augmented Generation (RAG), and MLOps. Passionate about building robust, scalable AI platforms and document analysis solutions.
                     </p>
                     <div class="hero-actions">
                         <a href="#portfolio" class="btn btn-primary">
                             <span>View My Work</span>
                             <i class="fa-solid fa-arrow-right"></i>
                         </a>
-                        <a href="#contact" class="btn btn-secondary">
-                            <span>Let's Talk</span>
+                        <a href="assets/resume.pdf" class="btn btn-secondary" download>
+                            <span>Download Resume</span>
+                            <i class="fa-solid fa-download"></i>
                         </a>
                     </div>
                     <div class="social-links">
@@ -148,10 +149,10 @@
                     <div class="about-info">
                         <h3 class="about-subtitle">Who am I?</h3>
                         <p class="about-text">
-                            I am a motivated Full-Stack Developer with experience building modern web architectures using the MERN stack and integrating intelligence layers like the Gemini API. 
+                            I am an Aspiring AI Engineer and Computer Engineering graduate (2025) with hands-on experience in Retrieval-Augmented Generation (RAG), LangChain, and Generative AI.
                         </p>
                         <p class="about-text">
-                            I hold a Bachelor of Engineering in Computer Engineering from Pune, India. My approach centers on modularity, robust database designs (MongoDB, MySQL, PostgreSQL), and responsive layout engineering using Tailwind CSS and modern styling systems.
+                            My focus centers on constructing LLM pipelines, automating model validation (LLM-as-a-judge), and deploying robust data systems. I have built custom frameworks utilizing the Gemini API, Streamlit, and GitHub Actions (CI/CD) workflows.
                         </p>
                         
                         <div class="stats-grid">
@@ -160,13 +161,19 @@
                                 <span class="stat-label">Years Experience</span>
                             </div>
                             <div class="stat-card">
-                                <span class="stat-num" data-val="6">6+</span>
-                                <span class="stat-label">Projects Completed</span>
+                                <span class="stat-num" data-val="3">3+</span>
+                                <span class="stat-label">AI Projects</span>
                             </div>
                             <div class="stat-card">
-                                <span class="stat-num" data-val="100">100+</span>
-                                <span class="stat-label">Users Supported</span>
+                                <span class="stat-num" data-val="1">1+</span>
+                                <span class="stat-label">Hackathon Wins</span>
                             </div>
+                        </div>
+                        <div class="about-actions" style="margin-top: 1.5rem;">
+                            <a href="assets/resume.pdf" class="btn btn-primary" download>
+                                <span>Download CV / Resume</span>
+                                <i class="fa-solid fa-download"></i>
+                            </a>
                         </div>
                     </div>
 
@@ -216,7 +223,7 @@
 
                             <div class="skill-group">
                                 <div class="skill-info">
-                                    <span class="skill-name">AI & Data Engineering (Gemini API, LLMs, Scikit-learn)</span>
+                                    <span class="skill-name">AI & Data Engineering (Gemini API, LLMs, RAG, LangChain, MLOps)</span>
                                     <span class="skill-percent">80%</span>
                                 </div>
                                 <div class="skill-bar-bg">
@@ -302,37 +309,67 @@
                     <div class="portfolio-item card-glass" data-category="web">
                         <div class="project-img-container">
                             <div class="project-overlay-gradient"></div>
-                            <div class="project-visual p-vis-1">
-                                <div class="cube-wrapper">
-                                    <div class="cube">
-                                        <div class="face front"></div>
-                                        <div class="face back"></div>
-                                        <div class="face right"></div>
-                                        <div class="face left"></div>
-                                        <div class="face top"></div>
-                                        <div class="face bottom"></div>
+                            <div class="project-visual p-vis-4">
+                                <div class="code-editor-ui">
+                                    <div class="code-header"><span>ci-cd-eval.yml</span></div>
+                                    <div class="code-body">
+                                        <p class="code-line"><span class="t-pink">run</span>: python eval_pipeline.py</p>
+                                        <p class="code-line"><span class="t-blue">faithfulness</span>: <span class="t-cyan">94.2%</span></p>
+                                        <p class="code-line"><span class="t-yellow">status</span>: <span class="t-cyan">SUCCESS</span></p>
                                     </div>
                                 </div>
                             </div>
                             <div class="project-actions">
-                                <a href="https://ai-career-counselor-nine.vercel.app/" class="proj-action-btn" aria-label="View Project" target="_blank"><i class="fa-solid fa-link"></i></a>
-                                <a href="https://github.com/Ninaad783/ai-career-counselor" class="proj-action-btn" aria-label="GitHub" target="_blank"><i class="fa-brands fa-github"></i></a>
+                                <a href="https://ninaad783.github.io/CICD/" class="proj-action-btn" aria-label="View Project" target="_blank"><i class="fa-solid fa-link"></i></a>
+                                <a href="https://github.com/Ninaad783/CICD" class="proj-action-btn" aria-label="GitHub" target="_blank"><i class="fa-brands fa-github"></i></a>
                             </div>
                         </div>
                         <div class="project-details">
-                            <span class="project-cat">Web Application & AI</span>
-                            <h3 class="project-title">AI Career Counselor</h3>
-                            <p class="project-desc">A MERN platform generating personalized roadmaps, resume analysis, and skill-gap recommendations using Google's Gemini API.</p>
+                            <span class="project-cat">MLOps & DevOps</span>
+                            <h3 class="project-title">LLM Evaluation CI/CD Pipeline</h3>
+                            <p class="project-desc">Developed a Python-based MLOps pipeline running automated model evaluation, validation, and benchmarking checks. Implemented LLM-as-a-judge scoring frameworks to validate model outputs for quality, factual accuracy, and safety.</p>
                             <div class="project-tech">
-                                <span>React.js</span>
-                                <span>Node.js</span>
+                                <span>Python</span>
+                                <span>GitHub Actions</span>
                                 <span>Gemini API</span>
-                                <span>MongoDB</span>
+                                <span>MLOps</span>
                             </div>
                         </div>
                     </div>
 
                     <!-- Project 2 -->
+                    <div class="portfolio-item card-glass" data-category="web">
+                        <div class="project-img-container">
+                            <div class="project-overlay-gradient"></div>
+                            <div class="project-visual p-vis-2">
+                                <div class="mockup-ui">
+                                    <div class="mockup-header"><span class="dot-red"></span><span class="dot-yellow"></span><span class="dot-green"></span></div>
+                                    <div class="mockup-body">
+                                        <div class="mockup-line-long"></div>
+                                        <div class="mockup-line-short"></div>
+                                        <div class="mockup-circle"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://medecho.vercel.app" class="proj-action-btn" aria-label="View Project" target="_blank"><i class="fa-solid fa-link"></i></a>
+                                <a href="https://github.com/Ninaad783/medecho" class="proj-action-btn" aria-label="GitHub" target="_blank"><i class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-cat">Clinical & AI</span>
+                            <h3 class="project-title">MedEcho</h3>
+                            <p class="project-desc">Designed an AI diagnostic platform using multimodal models to analyze medical images and speech inputs. Integrated Gemini 2.5 Flash for radiography anomaly localization and symptom extraction, and LangChain for RAG pipelines.</p>
+                            <div class="project-tech">
+                                <span>React.js</span>
+                                <span>LangChain</span>
+                                <span>MongoDB</span>
+                                <span>Gemini API</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
                     <div class="portfolio-item card-glass" data-category="hybrid">
                         <div class="project-img-container">
                             <div class="project-overlay-gradient"></div>
@@ -353,76 +390,13 @@
                         <div class="project-details">
                             <span class="project-cat">Interactive & AI</span>
                             <h3 class="project-title">AI Attendance System</h3>
-                            <p class="project-desc">A smart Streamlit web application that automates profile verification and presence logging using artificial intelligence.</p>
+                            <p class="project-desc">Engineered an automated face-matching computer vision workflow leveraging Gemini Vision API to verify users. Built robust data pipelines using Pandas and NumPy to preprocess, validate, and log real-time attendance records.</p>
                             <div class="project-tech">
                                 <span>Python</span>
+                                <span>Pandas</span>
+                                <span>NumPy</span>
                                 <span>Streamlit</span>
                                 <span>Gemini API</span>
-                                <span>Automation</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project 3 -->
-                    <div class="portfolio-item card-glass" data-category="web">
-                        <div class="project-img-container">
-                            <div class="project-overlay-gradient"></div>
-                            <div class="project-visual p-vis-4">
-                                <div class="code-editor-ui">
-                                    <div class="code-header"><span>ci-cd-eval.yml</span></div>
-                                    <div class="code-body">
-                                        <p class="code-line"><span class="t-pink">run</span>: python eval_pipeline.py</p>
-                                        <p class="code-line"><span class="t-blue">faithfulness</span>: <span class="t-cyan">94.2%</span></p>
-                                        <p class="code-line"><span class="t-yellow">status</span>: <span class="t-cyan">SUCCESS</span></p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="project-actions">
-                                <a href="https://ninaad783.github.io/CICD/" class="proj-action-btn" aria-label="View Project" target="_blank"><i class="fa-solid fa-link"></i></a>
-                                <a href="https://github.com/Ninaad783/CICD" class="proj-action-btn" aria-label="GitHub" target="_blank"><i class="fa-brands fa-github"></i></a>
-                            </div>
-                        </div>
-                        <div class="project-details">
-                            <span class="project-cat">MLOps & DevOps</span>
-                            <h3 class="project-title">LLM Evaluation CI/CD Pipeline</h3>
-                            <p class="project-desc">An automated MLOps pipeline designed to run quality metrics (LLM-as-a-judge) on knowledge base, prompt, or model changes using Gemini and GitHub Actions.</p>
-                            <div class="project-tech">
-                                <span>Gemini API</span>
-                                <span>GitHub Actions</span>
-                                <span>Python</span>
-                                <span>MLOps</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project 4 -->
-                    <div class="portfolio-item card-glass" data-category="web">
-                        <div class="project-img-container">
-                            <div class="project-overlay-gradient"></div>
-                            <div class="project-visual p-vis-2">
-                                <div class="mockup-ui">
-                                    <div class="mockup-header"><span class="dot-red"></span><span class="dot-yellow"></span><span class="dot-green"></span></div>
-                                    <div class="mockup-body">
-                                        <div class="mockup-line-long"></div>
-                                        <div class="mockup-line-short"></div>
-                                        <div class="mockup-circle"></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="project-actions">
-                                <a href="https://volunconnect-client.onrender.com" class="proj-action-btn" aria-label="View Project" target="_blank"><i class="fa-solid fa-link"></i></a>
-                                <a href="https://github.com/Ninaad783/ai-vol-platform" class="proj-action-btn" aria-label="GitHub" target="_blank"><i class="fa-brands fa-github"></i></a>
-                            </div>
-                        </div>
-                        <div class="project-details">
-                            <span class="project-cat">Full-Stack & AI</span>
-                            <h3 class="project-title">VolunConnect</h3>
-                            <p class="project-desc">An AI-powered volunteer matching platform featuring a MERN server, a Python recommendation service, and a responsive dashboard client.</p>
-                            <div class="project-tech">
-                                <span>React.js</span>
-                                <span>Node.js</span>
-                                <span>Python</span>
-                                <span>MongoDB</span>
                             </div>
                         </div>
                     </div>
@@ -443,36 +417,40 @@
                     <!-- Timeline Item 1 -->
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
-                        <div class="timeline-date">Jan 2024 – Apr 2024</div>
+                        <div class="timeline-date">Jan 2024 – Feb 2024</div>
                         <div class="timeline-content card-glass">
                             <span class="timeline-badge">Internship</span>
-                            <h3 class="timeline-title">Javascript Development Intern</h3>
+                            <h3 class="timeline-title">MERN Stack Development Intern</h3>
                             <h4 class="timeline-subtitle">Mira Advanced Engineering, Mumbai</h4>
-                            <p class="timeline-text">Developed 3+ full-stack web applications using MERN. Built secure CRUD modules and user authentication systems with MySQL and Firebase, supporting 100+ active test users.</p>
+                            <p class="timeline-text">Developed 3+ full-stack web application modules using the MERN stack, facilitating front-to-back integration. Built secure CRUD modules and RESTful APIs using MySQL and Firebase databases for user authentication.</p>
                         </div>
                     </div>
 
                     <!-- Timeline Item 2 -->
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
-                        <div class="timeline-date">2023 - 2025</div>
+                        <div class="timeline-date">Graduated 2025</div>
                         <div class="timeline-content card-glass">
-                            <span class="timeline-badge">Leadership</span>
-                            <h3 class="timeline-title">TPO Member (Placement Coordinator)</h3>
-                            <h4 class="timeline-subtitle">MMIT, Pune</h4>
-                            <p class="timeline-text">Collaborated with administration and recruiters to organize college recruitment activities, managed student database streams, and assisted recruiters during major on-campus hiring drives.</p>
+                            <span class="timeline-badge">Education</span>
+                            <h3 class="timeline-title">Bachelor of Engineering (B.E.)</h3>
+                            <h4 class="timeline-subtitle">Marathwada Mitra Mandal’s Institute Of Technology, Pune</h4>
+                            <p class="timeline-text">Graduated in Computer Engineering with a cumulative GPA of <strong>7.65/10</strong>.</p>
                         </div>
                     </div>
 
                     <!-- Timeline Item 3 -->
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
-                        <div class="timeline-date">2021 - 2025</div>
+                        <div class="timeline-date">2024 – Present</div>
                         <div class="timeline-content card-glass">
-                            <span class="timeline-badge">Education</span>
-                            <h3 class="timeline-title">B.E. in Computer Engineering</h3>
-                            <h4 class="timeline-subtitle">MMIT Lohgaon, Pune</h4>
-                            <p class="timeline-text">Graduated with a 7.65/10 CGPA. Winner of MMIT campus Bug Bounty competition, and secured 1st Runner-up at the COMSYS Hackathon 2024 for an innovative web-based system.</p>
+                            <span class="timeline-badge">Achievements</span>
+                            <h3 class="timeline-title">Certifications & Awards</h3>
+                            <h4 class="timeline-subtitle">IBM & Campus Competitions</h4>
+                            <p class="timeline-text">
+                                • <strong>IBM Professional Certificates</strong>: RAG & Agentic AI, AI Engineering (In Progress).<br>
+                                • <strong>COMSYS Hackathon 2024</strong>: Secured 1st Runner-up for an innovative Medical Report Analyzer (MedEcho).<br>
+                                • <strong>Bug Bounty Competition</strong>: Winner of the campus-wide Bug Bounty Competition.
+                            </p>
                         </div>
                     </div>
                 </div>
